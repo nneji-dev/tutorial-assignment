@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IDENTIFICATION FORM.NG</title>
+  
+     <link rel="stylesheet" type="text/css" href="id.css"/>
+  <style>
+    h1 {
+      color:rgba(202, 1, 1, 0.959);
+      font-family:'Arial', Arial, sans-serif;
+      font-weight: 700;
+      font-size: 5rem;
+      top:20px ;
+    }
+    h2{
+      font-size: 2rem;
+      color: black;
+    }
+
+    p {
+      color: rgb(0, 0, 0);
+    }
+
+    #myFlexDiv {
+      display: flex;
+      flex-direction: row;
+      gap: 20px;
+    }
+
+    #Fname {
+      display: flex;
+      width: 30%;
+    }
+
+
+    body {
+      background: linear-gradient(20deg, #f66, #04f, #ff4, #000);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      margin: 20px;
+  }
+  input {
+    background-color:rgba(255, 255, 255, 0.726);
+    padding: 10px 20px;
+    border-radius: 24px;
+    border: 1px solid rgba(#fff, #fff, #fff, 1)
+  }
+
+  #title {
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+  }
+
+    </style>
+</head>
+
+<body>
+
+  <h1>BORNO STATE HIGH COURT</h1>
+    <h2 id="title">IDENTIFICATION FORM</h2>
+    <input type="file" id="passport1" alt="PASSPORT">
+    <form class="myForm"></form>
+    <label for="name"><b> Name:</b ></label>
+    <div id="myFlexDiv">
+      <input type="text" id="Fname" name="FirstName" placeholder="First Name">
+      <input type="text" id="Fname" name="MiddleName" placeholder="Middle Name">
+      <input type="text" id="Fname" name="Surname" placeholder="Surname">
+    </div>
+      <p><label for="birthday"><b>Date of birth:</b></label>
+      <input type="date" id="birthday" name="birthday">
+    <label for="tel"><b>Phone No.:</b></label>
+    <input type="numbers" id="tel" name="tel">
+    </p>
+     <b>Gender</b>
+     <p><input type="radio" id="gen" name="gender" value="Male">
+      <label for="male">Male</label>
+      <input type="radio" id="gen" name="gender" value="Female">
+      <label for="female">Female</label>
+      </p>
+        <label for="place of birth"><b>Place of birth</b>
+        <input type="text,numbers" id="place of birth">
+        </p>
+        <p><label for="state"><b>State Of Origin:</b></label>
+        <input type="text" name="state" id="state">
+        <label for="home Town/LGA"><b>Home Town/LGA:</b></label>
+        <input type="text" id="LGA" name="LGA">
+      </p>
+        <p><label for="email"><b>Email:</b></label>
+        <input type="alphabet,nubers" id="email" name="email">
+      </p>
+      
+      <label for="Religion"><b>Religion:</b></label>
+      <input type="text" id="religion" name="religion">
+      <p> <label for="marital status"><b>Marital Status</b></label>
+        <select id="marital status" name="marital status">
+          <option value="married">Married</option>
+          <option value="divorced">Divorced</option>
+          <option value="widow">Widow</option>
+          <option value="single">Single</option>
+        </select>
+        <label for="health"><b>Health Status (disability):</b></label>
+        <input type="text" id="health" name="health">
+      </p>
+      <h3><b>GUARDIAN'S INFORMATION</b></h3>
+  <label for="name"><b>Name:</b></label>
+  <input type="text" id="Fname" name="Fname" placeholder="firstname      middlename      surname"><br>
+    <label for="tel"><b>Phone No.:</b></label>
+    <input type="numbers" id="tel" name="tel">
+  <label for="resident"><b>Address:</b></label>
+    <input type="text" id="resident" name="resident">
+    <p>
+    <label for="resident"><b>Applicant signature:</b></label>
+    <input type="text" id="resident" name="resident">
+    <label for="resident"><b>DIRECTOR SIGNATURE:</b></label>
+    <input type="text"resident" name="resident"></p>
+    </form>
+</body>
+
+</html>

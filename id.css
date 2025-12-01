@@ -1,0 +1,15 @@
+#passport1{
+    position:absolute;
+    right: 30px;
+    height: 180px;
+    width: 150px;
+    top: 50px;
+    background-color:rgba(168, 164, 164, 0.397);
+    border-image-outset: 10px;
+
+    backdrop-filter: blur(8px);
+}
+
+::placeholder{
+    color: rgba(0, 0, 0, 0.329);
+}
